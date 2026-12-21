@@ -2,10 +2,11 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Adrien Guesnel - Freelance Lead Tech React.js / Node.js",
-    short_name: "Adrien Guesnel - Freelance Lead Tech React.js / Node.js",
+    name: "Adrien Guesnel · Freelance Senior Full Stack Developer",
+    short_name: "Adrien Guesnel",
     orientation: "portrait-primary",
-    description: "Le site pour tout savoir sur le West Coast Swing.",
+    description:
+      "Portfolio of Adrien Guesnel, freelance senior full stack developer (Node.js, TypeScript, React).",
     start_url: "/",
     display: "standalone",
     background_color: "#FFF5E1",

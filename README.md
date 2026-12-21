@@ -1,6 +1,6 @@
 # Portfolio
 
-Personal portfolio site built with Next.js, Tailwind, and Storybook to showcase my freelance React/Node.js developer activity.
+Personal portfolio site built with Next.js, Tailwind, and Storybook to present my work as a freelance senior full stack developer (Node.js, TypeScript, React).
 
 ## Overview
 

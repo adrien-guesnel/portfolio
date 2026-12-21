@@ -77,7 +77,7 @@ test.describe("Theme without JavaScript", () => {
     await page.goto("/en");
 
     await expect(page.locator("body")).toHaveCSS("background-color", "rgb(255, 255, 255)");
-    await expect(page.getByText(/^Tech Lead with 10\+ years/)).toHaveCSS(
+    await expect(page.getByText(/^Ten years of experience, seven of them/)).toHaveCSS(
       "color",
       "rgb(58, 65, 80)",
     );
