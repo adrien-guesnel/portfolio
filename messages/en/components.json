@@ -6,7 +6,7 @@
     "to": "to"
   },
   "footer": {
-    "copyright": "© {currentYear} Adrien Guesnel · Freelance Tech Lead",
+    "copyright": "© {currentYear} Adrien Guesnel · Freelance Senior Full Stack Developer",
     "social": "Social",
     "release": "v{version}",
     "build": "{channel} · built {date} UTC"
@@ -23,6 +23,6 @@
     "language": "Language",
     "mainNavigation": "Main navigation",
     "menu": "Menu",
-    "tagline": "tech lead · freelance"
+    "tagline": "full stack · freelance"
   }
 }

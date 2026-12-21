@@ -2,32 +2,32 @@
   "Approach": {
     "cards": [
       {
-        "proof": "Migration from MongoDB Atlas to PostgreSQL proposed to the client, arbitrated and carried out.",
-        "proofSource": "Loopaero",
-        "text": "Choose an architecture that lasts, and evolve it when the product requires it.",
-        "title": "Architecture & technical choices"
+        "proof": "Authentication redesign, then an extended engagement to support the team on API key management.",
+        "proofSource": "Linkup",
+        "text": "Join an existing team, adopt its tools and processes, work autonomously and reach out to the right people when it helps.",
+        "title": "Joining the team"
       },
       {
         "proof": "Analysis of the Ségur requirements: gaps identified, developments estimated and prioritised.",
         "proofSource": "Bloom Care",
-        "text": "Turn business needs into a realistic scope: analyse, estimate, prioritise, show early.",
-        "title": "Scoping & prioritisation"
+        "text": "Understand the business need before writing code: ask questions, estimate, prioritise, show early.",
+        "title": "Understanding the need"
       },
       {
-        "proof": "Onboarding and mentoring of a developer; team coordination with institutional stakeholders.",
-        "proofSource": "Loopaero · Bloom Care",
-        "text": "Code reviews, good practices, growing autonomy, and the link between the team, the product and external stakeholders.",
-        "title": "Team & coordination"
+        "proof": "Migration from MongoDB Atlas to PostgreSQL proposed to the client, evaluated and carried out.",
+        "proofSource": "Loopaero",
+        "text": "Design a solution that fits the project and build it, from the backend to the interfaces. AI is an everyday tool, and I stay in control of what gets delivered.",
+        "title": "Design & development"
       },
       {
         "proof": "Sentry monitoring, tooling and documentation: 70% fewer support tickets.",
         "proofSource": "Chance",
-        "text": "Automated tests, CI/CD and deployment owned end to end, to ship without regressions.",
+        "text": "Automated tests, CI/CD, deployment and monitoring, to ship without regressions and keep track of what runs in production.",
         "title": "Quality & production"
       }
     ],
     "kicker": "01 / Approach",
-    "title": "What I take ownership of as a Tech Lead"
+    "title": "From business need to production"
   },
   "Articles": {
     "allArticles": "All articles on Medium",
@@ -61,22 +61,23 @@
         "company": "Bloom Care",
         "imageAlt": "Bloom Care logo",
         "items": [
-          "Requirements tracking, team coordination, institutional stakeholders",
-          "Compliance documents, estimation and prioritisation of developments",
+          "Requirements analysis, compliance documents, estimation and prioritisation of developments",
+          "Development of the required changes in the ERP, coordination with the team and public-sector stakeholders",
+          "New features for the ERP's AI assistant",
           "Preparation of the Pro Santé Connect, MSSanté and INSi integration: e-proxy and accreditations"
         ],
         "key": "bloom-care",
         "period": "2026",
         "sector": "E-health",
-        "tags": ["DDD", "Clean Architecture", "Terraform"],
-        "title": "Led the Ségur compliance project of an AI-native ERP"
+        "tags": ["Node.js", "React", "PostgreSQL", "Clean Architecture"],
+        "title": "Ségur compliance of an AI-native ERP, handled end to end"
       },
       {
         "company": "Linkup",
         "imageAlt": "Linkup logo",
         "items": [
-          "Sessions, token rotation and SSO, including data migration",
-          "API key management: quotas, budget limits, team distribution",
+          "Sessions, token rotation and SSO, with existing accounts migrated without disruption",
+          "Extended engagement on API key management: quotas, budget limits, allocation per team",
           "Automated frontend tests with Playwright"
         ],
         "key": "linkup",
@@ -89,7 +90,7 @@
         "company": "TellDem",
         "imageAlt": "Preview of the TellDem app",
         "items": [
-          "Full ownership, from design to deployment on AWS",
+          "Backend lead developer: full ownership, from design to deployment on AWS",
           "Documented REST API (OpenAPI / Swagger) and Jest tests",
           "Moderation back-office delivered with Retool"
         ],
@@ -97,7 +98,7 @@
         "period": "2025",
         "sector": "Social network",
         "tags": ["NestJS", "Prisma", "PostgreSQL"],
-        "title": "Backend lead developer of a social network MVP, delivered in 3 months"
+        "title": "Backend of a social network MVP, delivered in 3 months"
       }
     ],
     "description": "The context, my role, what was delivered.",
@@ -109,7 +110,7 @@
       "phases": [
         {
           "items": [
-            "Architecture choices (Next.js, GraphQL, MongoDB Atlas) and requirements scoping with the client",
+            "Requirements scoping with the client and architecture choices (Next.js, GraphQL, MongoDB Atlas)",
             "Regular demos to validate every feature",
             "Onboarding of a developer, code reviews and good practices"
           ],
@@ -117,7 +118,7 @@
         },
         {
           "items": [
-            "Migration from MongoDB Atlas to PostgreSQL proposed, arbitrated and carried out",
+            "Migration from MongoDB Atlas to PostgreSQL proposed, evaluated and carried out",
             "Redesign of the NestJS backend and of the authentication (Supabase)",
             "End-to-end deployment: GitHub Actions, Docker, Heroku"
           ],
@@ -144,25 +145,25 @@
     "formTitle": "Write a message",
     "invalidEmail": "Enter a valid email address, for example name@domain.com",
     "kicker": "07 / Contact",
-    "lead": "Let's talk about the context, the technical stakes and the role you need.",
+    "lead": "Let's talk about the context, the need and the team I would join.",
     "message": "Message",
     "messageSent": "Your message has been sent!\nI will respond to you as soon as possible at the email address provided: {email}",
     "name": "Name",
     "optional": "(optional)",
     "placeholderCompanyName": "My company",
     "placeholderEmail": "email@domain.com",
-    "placeholderMessage": "Hi, we are looking for a Tech Lead for our product. Are you available to talk about it?",
+    "placeholderMessage": "Hi, we are looking for a senior full stack developer. Are you available?",
     "placeholderName": "John Doe",
     "recaptchaRequired": "Please complete the reCAPTCHA before sending your message",
     "required": "This field is required",
     "submit": "Send the message",
     "timezoneLabel": "timezone",
     "timezoneValue": "GMT+1 (Paris time)",
-    "title": "A product to scope, a team to move forward?"
+    "title": "A project to take on, a team to strengthen?"
   },
   "Experience": {
     "asideLabel": "Education and profile",
-    "domains": ["Regulated e-health", "Aviation", "AI", "AdTech", "TravelTech", "Banking"],
+    "domains": ["Regulated e-health", "AI", "Banking", "Aviation", "AdTech", "TravelTech"],
     "domainsTitle": "Domains",
     "education": [
       {
@@ -180,7 +181,7 @@
         {
           "company": "Bloom Care",
           "period": "2026",
-          "text": "Led the Ségur compliance project of an AI-native ERP"
+          "text": "End-to-end ownership of the Ségur compliance of an AI-native ERP"
         },
         {
           "company": "Linkup",
@@ -195,33 +196,33 @@
         {
           "company": "Loopaero",
           "period": "2023 → 2025",
-          "text": "Tech Lead of a private jet booking SaaS, built from scratch"
+          "text": "Lead developer of a private jet booking SaaS, built from scratch"
         }
       ],
       "period": "2023 → 2026",
-      "subtitle": "Startups and scale-ups: SaaS, e-health, AI, aviation · remote",
-      "title": "Freelance Tech Lead & lead developer"
+      "subtitle": "Startups: SaaS, e-health, AI, aviation · remote",
+      "title": "Freelance Senior Full Stack Developer"
     },
     "jobs": [
       {
         "period": "2022 → 2023",
         "subtitle": "Chance · Career coaching, more than 7,000 users",
-        "title": "Senior Fullstack Developer"
+        "title": "Senior Full Stack Developer"
       },
       {
         "period": "2019 → 2022",
         "subtitle": "Ogury · AdTech, over a billion requests per month, OMID point of contact for the team",
-        "title": "Fullstack Developer"
+        "title": "Full Stack Developer"
       },
       {
         "period": "2016 → 2019",
         "subtitle": "Amadeus, then Sermes · TravelTech, electrical equipment distribution",
-        "title": "Fullstack Engineer"
+        "title": "Full Stack Developer"
       },
       {
         "period": "2012 → 2015",
         "subtitle": "Natixis · Led a 50 man-day project in a team of 3",
-        "title": "Work-study software engineer"
+        "title": "Apprentice Software Engineer"
       }
     ],
     "kicker": "03 / Experience",
@@ -234,31 +235,16 @@
     "rows": [
       {
         "items": [
-          "Requirements scoping",
-          "Estimation & prioritisation",
-          "Code reviews",
-          "Mentoring & onboarding",
-          "Client demos",
-          "Technical documentation",
-          "Agile / Scrum"
-        ],
-        "label": "Technical leadership"
-      },
-      {
-        "items": ["Clean Architecture", "DDD", "CQRS", "Event-driven (Kafka)", "Microservices"],
-        "label": "Architecture"
-      },
-      {
-        "items": [
           "TypeScript",
           "Node.js",
           "NestJS",
           "PostgreSQL",
+          "SQL",
           "MongoDB",
-          "GraphQL",
           "Prisma",
           "Redis",
-          "Python"
+          "Python",
+          "Databricks"
         ],
         "label": "Backend & data"
       },
@@ -267,29 +253,53 @@
         "label": "Frontend & back-offices"
       },
       {
+        "items": [
+          "Clean Architecture",
+          "DDD",
+          "REST API",
+          "GraphQL",
+          "CQRS",
+          "Event-driven (Kafka)",
+          "Microservices"
+        ],
+        "label": "Architecture & API"
+      },
+      {
+        "items": ["Claude Code", "GitHub Copilot", "LLM integration", "OpenAI function calling"],
+        "label": "AI"
+      },
+      {
+        "items": ["Docker", "CI/CD", "GitHub Actions", "Terraform", "AWS"],
+        "label": "Cloud & DevOps"
+      },
+      {
+        "items": ["Jest", "Vitest", "Playwright", "Sentry", "Datadog"],
+        "label": "Testing & monitoring"
+      },
+      {
         "items": ["OpenID Connect", "SSO", "Better Auth", "Auth0", "GDPR"],
         "label": "Security & identity"
       },
       {
-        "items": ["Docker", "CI/CD", "GitHub Actions", "Terraform", "AWS"],
-        "label": "Delivery"
-      },
-      {
-        "items": ["Jest", "Vitest", "Playwright", "Sentry", "Datadog"],
-        "label": "Quality"
-      },
-      {
-        "items": ["Claude Code", "GitHub Copilot", "LLM integration"],
-        "label": "AI"
+        "items": [
+          "Requirements analysis",
+          "Estimation & prioritisation",
+          "Code reviews",
+          "Mentoring & onboarding",
+          "Client demos",
+          "Technical documentation",
+          "Agile / Scrum"
+        ],
+        "label": "Methods & teamwork"
       }
     ],
     "title": "Methods and technologies"
   },
   "Hero": {
-    "available": "Available for a Tech Lead engagement",
+    "available": "Available for a freelance engagement",
     "card": [
-      { "label": "role", "value": "Tech Lead · Lead dev" },
-      { "label": "stack", "value": "TypeScript · NestJS · React" },
+      { "label": "role", "value": "Senior Full Stack" },
+      { "label": "stack", "value": "Node.js · TypeScript · React" },
       { "label": "base", "value": "Strasbourg, France" },
       { "label": "languages", "value": "FR · EN (TOEIC 930)" }
     ],
@@ -306,21 +316,21 @@
     "clientsTitle": "They trusted me",
     "ctaPrimary": "Book a discovery call",
     "ctaSecondary": "See the case studies",
-    "lead": "Tech Lead with 10+ years of development, 7 of them in startups and scale-ups. Architecture choices, requirements scoping with the client, code reviews and mentoring, production releases. TypeScript stack: Node.js, NestJS, React, PostgreSQL.",
+    "lead": "Ten years of experience, seven of them in startups, in sectors such as healthcare, AI and banking. I settle quickly into existing teams and work autonomously, from the business need to production. I use AI daily as a development tool, while staying in control of what I deliver.",
     "location": "Strasbourg · remote or on-site",
     "photoAlt": "Portrait of Adrien Guesnel in a blazer and white shirt, arms crossed, smiling",
     "socialLabel": "Online profiles",
     "stats": [
-      { "label": "of development, 7 of them in startups and scale-ups", "value": "10+ yrs" },
-      { "label": "of technical ownership of a SaaS built from scratch", "value": "2+ yrs" }
+      { "label": "of experience as a developer, 7 of them in startups", "value": "10 yrs" },
+      { "label": "on a SaaS built from scratch, from scoping to production", "value": "2+ yrs" }
     ],
     "statsLabel": "Key figures",
-    "title": "A Tech Lead who is part of <accent>the team</accent>, supports it and helps it grow."
+    "title": "A senior full stack developer who sees your projects through, <accent>end to end</accent>."
   },
   "Home": {
     "seo": {
-      "description": "Freelance TypeScript Tech Lead (Node.js, NestJS, React, PostgreSQL) based in Strasbourg. Architecture, scoping, code reviews and production releases for SaaS products.",
-      "title": "Adrien Guesnel · Freelance TypeScript Tech Lead"
+      "description": "Freelance senior full stack developer (Node.js, TypeScript, React). Ten years of experience, seven of them in startups, from business need to production.",
+      "title": "Adrien Guesnel · Freelance Senior Full Stack Developer"
     },
     "skipToMainContent": "Skip to main content"
   },

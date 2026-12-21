@@ -1,10 +1,10 @@
 # Design
 
-Design reference for the Tech Lead redesign of the portfolio (aguesnel.fr). It carries the content of the design artifact so the repository holds the source of truth. The site follows it; when the two disagree, update this file first.
+Design reference for the portfolio (aguesnel.fr). It carries the content of the design artifact so the repository holds the source of truth. The site follows it; when the two disagree, update this file first.
 
 ## Private artifact
 
-The artifact is private: only its owner can open it. Do not share it or publish its URL elsewhere. It holds the interactive canvas; this file holds its content. An agent running in the owner's sessions can open it with the Artifact tool (`read` action) to check a detail this file leaves out.
+The artifact is private: only its owner can open it. Do not share it or publish its URL elsewhere. It holds the interactive canvas; this file holds its content. The canvas predates the move from the Tech Lead to the Senior Full Stack Developer positioning: its layout still applies, its copy does not. An agent running in the owner's sessions can open it with the Artifact tool (`read` action) to check a detail this file leaves out.
 
 | Artifact | Content | URL |
 |---|---|---|
@@ -12,18 +12,18 @@ The artifact is private: only its owner can open it. Do not share it or publish 
 
 ## Identity
 
-The site sells one profile: **Tech Lead freelance, TypeScript**. Everything on the page supports that claim with a fact from a real mission, and nothing contradicts it. The look is an engineering log: a quiet ground, one blue accent, monospace labels for metadata (`01 / Approche`, dates, roles), and a portrait that reads professional and approachable (blazer, open collar, no tie, arms crossed, smiling).
+The site sells one profile: **Développeur Full Stack Senior freelance (Node.js, TypeScript, React)**. The core message: ten years of experience, seven of them in startups; joins an existing team quickly; takes a topic from the business need to production, autonomously; uses AI daily as a development tool while keeping control. Lead work is a fact of the missions concerned, never the main identity. Everything on the page supports that claim with a fact from a real mission, and nothing contradicts it. The look is an engineering log: a quiet ground, one blue accent, monospace labels for metadata (`01 / Approche`, dates, roles), and a portrait that reads professional and approachable (blazer, open collar, no tie, arms crossed, smiling).
 
-There is no logo besides the `AG` monogram: a 40px rounded square in `ink` with the initials in `on-ink`, followed by the name and the `tech lead · freelance` line.
+There is no logo besides the `AG` monogram: a 40px rounded square in `ink` with the initials in `on-ink`, followed by the name and the `full stack · freelance` line.
 
 ## Content fundamentals
 
 The site is bilingual (`fr` default, `en`). Copy lives in `messages/{fr,en}`; the examples below are the French strings.
 
 - Facts over adjectives. Every claim points to a mission: « Migration de MongoDB Atlas vers PostgreSQL proposée au client, arbitrée et réalisée. » No superlatives, no self-praise.
-- One title per mission, the same as the Tech Lead CV in `cv-maker`: Loopaero « Tech Lead », TellDem « Lead développeur backend », Bloom Care « Pilotage de la mise en conformité Ségur ». Never a title the mission does not support.
+- One title per mission, the same as the main profile (`fullstack-ia`) of the CV in `cv-maker`: Loopaero « Lead développeur », TellDem « Lead développeur backend », Bloom Care and Linkup « Développeur Full Stack Senior » (the overall freelance title). Never a title the mission does not support.
 - Say only what was delivered: Bloom Care is « Préparation de l'intégration de Pro Santé Connect, MSSanté et INSi », not « intégration ».
-- Key figures in the hero are only « 10+ ans » and « 2+ ans de responsabilité technique d'un SaaS construit de zéro ». Other figures (9 mois, -70 %, 2 semaines) stay inside their case study or proof.
+- Key figures in the hero are only « 10 ans d'expérience en développement, dont 7 en startups » and « 2+ ans sur un SaaS construit de zéro, du cadrage à la mise en production ». Other figures (9 mois, -70 %, 2 semaines) stay inside their case study or proof.
 - Never display the email address. Contact goes through the form and the cal.com link.
 - No CV download.
 - Every « Réserver un appel » points to `BOOKING_DISCOVERY_CALL_URL` (cal.com).
@@ -79,7 +79,7 @@ The dark theme is a palette of its own, not an inversion: `link` is lighter than
 - Container: `max-width: 1200px`, horizontal padding `clamp(16px, 4vw, 24px)`.
 - Section padding: `clamp(56px, 9vw, 96px)` top and bottom. Section head bottom margin `clamp(32px, 5vw, 48px)`.
 - Grid gap 16px between cards; 24 to 32px between columns.
-- Breakpoints: ≤1080px (tablet: burger menu, hero stacks with the photo under the text at max 440px wide, 4 and 3 column grids become 2, the last odd card spans the row, case study image above text, experience aside under the timeline, contact stacked); ≤640px (phone: language switch and nav CTA move into the menu, buttons full width, every grid one column, row labels above content); ≤380px (the `tech lead · freelance` line is hidden).
+- Breakpoints: ≤1080px (tablet: burger menu, hero stacks with the photo under the text at max 440px wide, 4 and 3 column grids become 2, the last odd card spans the row, case study image above text, experience aside under the timeline, contact stacked); ≤640px (phone: language switch and nav CTA move into the menu, buttons full width, every grid one column, row labels above content); ≤380px (the `full stack · freelance` line is hidden).
 - No horizontal scroll at 320px wide.
 
 ### Shape, borders and elevation
@@ -136,10 +136,10 @@ WCAG 2.2 AA in both themes is a release criterion. Run the project agent `.claud
 |---|---|---|---|---|
 | 0 | Navigation | | `bg` | Monogram and name, links (Approche, Réalisations, Parcours, Expertises, Contact), FR/EN, theme toggle, « Réserver un appel » |
 | 1 | Hero and references | `top` | `bg` | Availability badge, h1, lead, two CTAs, two key figures, social links, portrait with the role card; « Ils m'ont fait confiance » list |
-| 2 | Approche | `approach` | `band` | 4 cards: Architecture & choix techniques, Cadrage & priorisation, Équipe & coordination, Qualité & mise en production, each with a proof from a mission |
+| 2 | Approche | `approach` | `band` | 4 cards: Intégration dans l'équipe, Analyse du besoin, Conception & développement, Qualité & mise en production, each with a proof from a mission |
 | 3 | Études de cas | `case-studies` | `bg` | Loopaero featured (two phases), then Bloom Care, Linkup, TellDem. Metadata format: Entreprise · Secteur · Période |
 | 4 | Parcours | `experience` | `band` | Freelance block 2023 → 2026 with its four missions, then employments; aside: education, domains, languages |
-| 5 | Expertises | `expertise` | `bg` | « Méthodes et technologies »: Leadership technique, Architecture, Backend & données, Frontend & back-offices, Sécurité & identité, Livraison, Qualité, IA. Neutral chips ordered by importance, no highlighting |
+| 5 | Expertises | `expertise` | `bg` | « Méthodes et technologies »: Backend & données, Frontend & back-offices, Architecture & API, IA, Cloud & DevOps, Tests & monitoring, Sécurité & identité, Méthodes & équipe. Neutral chips ordered by importance, no highlighting |
 | 6 | Témoignages | `testimonials` | `band` | Laurent G. (Bloom Care), Vincent B. (Chance), Antoine K. (Jedha) |
 | 7 | Articles | `articles` | `bg` | 3 Medium articles with direct links |
 | 8 | Contact | `contact` | `band` block | Avatar, title, base and timezone, cal.com button; form card |
@@ -170,4 +170,4 @@ Atomic design under `src/app/components/` (`@components/*`).
 - Do back every claim with a mission. Don't add a figure or title the CV does not support.
 - Do keep the accent for actions and highlights. Don't color chips or whole rows.
 - Do test both themes and 320px. Don't ship a white image block on the dark theme.
-- Don't show the email, a CV download, or a « Tech Lead » badge on a single card.
+- Don't show the email, a CV download, or a « Tech Lead » title.

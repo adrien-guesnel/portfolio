@@ -2,32 +2,32 @@
   "Approach": {
     "cards": [
       {
-        "proof": "Migration de MongoDB Atlas vers PostgreSQL proposée au client, arbitrée et réalisée.",
-        "proofSource": "Loopaero",
-        "text": "Choisir une architecture qui tient dans la durée, et la faire évoluer quand le produit l'exige.",
-        "title": "Architecture & choix techniques"
+        "proof": "Refonte de l'authentification, puis mission prolongée en renfort de l'équipe sur la gestion des clés API.",
+        "proofSource": "Linkup",
+        "text": "Rejoindre une équipe en place, adopter ses outils et ses process, avancer en autonomie et solliciter les bonnes personnes quand c'est utile.",
+        "title": "Intégration dans l'équipe"
       },
       {
         "proof": "Analyse du référentiel Ségur : écarts identifiés, développements estimés et priorisés.",
         "proofSource": "Bloom Care",
-        "text": "Traduire les besoins métier en périmètre réaliste : analyser, estimer, prioriser, montrer tôt.",
-        "title": "Cadrage & priorisation"
+        "text": "Comprendre le besoin métier avant de coder : questionner, estimer, prioriser, montrer tôt.",
+        "title": "Analyse du besoin"
       },
       {
-        "proof": "Onboarding et encadrement d'un développeur ; coordination de l'équipe face aux interlocuteurs institutionnels.",
-        "proofSource": "Loopaero · Bloom Care",
-        "text": "Revues de code, bonnes pratiques, montée en autonomie, et le lien entre l'équipe, le produit et les interlocuteurs externes.",
-        "title": "Équipe & coordination"
+        "proof": "Migration de MongoDB Atlas vers PostgreSQL proposée au client, arbitrée et réalisée.",
+        "proofSource": "Loopaero",
+        "text": "Concevoir une solution adaptée au projet et la développer, du backend aux interfaces. L'IA est un outil de tous les jours, je garde le contrôle sur ce qui est livré.",
+        "title": "Conception & développement"
       },
       {
         "proof": "Monitoring Sentry, outillage et documentation : -70 % de tickets support.",
         "proofSource": "Chance",
-        "text": "Tests automatisés, CI/CD et déploiement maîtrisés de bout en bout, pour livrer sans régression.",
+        "text": "Tests automatisés, CI/CD, déploiement et monitoring, pour livrer sans régression et suivre ce qui tourne en production.",
         "title": "Qualité & mise en production"
       }
     ],
     "kicker": "01 / Approche",
-    "title": "Ce que je prends en charge en tant que Tech Lead"
+    "title": "Du besoin métier à la mise en production"
   },
   "Articles": {
     "allArticles": "Tous les articles sur Medium",
@@ -61,22 +61,23 @@
         "company": "Bloom Care",
         "imageAlt": "Logo Bloom Care",
         "items": [
-          "Suivi des exigences, coordination de l'équipe, interlocuteurs institutionnels",
-          "Documents de conformité, estimation et priorisation des développements",
+          "Analyse du référentiel, documents de conformité, estimation et priorisation des développements",
+          "Développement des évolutions requises dans l'ERP, coordination avec l'équipe et les interlocuteurs institutionnels",
+          "Nouvelles fonctionnalités de l'assistant IA de l'ERP",
           "Préparation de l'intégration de Pro Santé Connect, MSSanté et INSi : e-proxy et habilitations"
         ],
         "key": "bloom-care",
         "period": "2026",
         "sector": "E-santé",
-        "tags": ["DDD", "Clean Architecture", "Terraform"],
-        "title": "Pilotage de la mise en conformité Ségur d'un ERP IA-natif"
+        "tags": ["Node.js", "React", "PostgreSQL", "Clean Architecture"],
+        "title": "Mise en conformité Ségur d'un ERP IA-natif, prise en charge de bout en bout"
       },
       {
         "company": "Linkup",
         "imageAlt": "Logo Linkup",
         "items": [
-          "Sessions, rotation des tokens et SSO, avec reprise des données",
-          "Gestion des clés API : quotas, limites budgétaires, répartition par équipe",
+          "Sessions, rotation des tokens et SSO, avec reprise des comptes existants sans interruption",
+          "Mission prolongée sur la gestion des clés API : quotas, limites budgétaires, répartition par équipe",
           "Tests front automatisés avec Playwright"
         ],
         "key": "linkup",
@@ -89,7 +90,7 @@
         "company": "TellDem",
         "imageAlt": "Aperçu de l'application TellDem",
         "items": [
-          "Responsabilité complète, de la conception au déploiement sur AWS",
+          "Lead développeur backend : responsabilité complète, de la conception au déploiement sur AWS",
           "API REST documentée (OpenAPI / Swagger) et tests Jest",
           "Back-office de modération livré avec Retool"
         ],
@@ -97,7 +98,7 @@
         "period": "2025",
         "sector": "Réseau social",
         "tags": ["NestJS", "Prisma", "PostgreSQL"],
-        "title": "Lead développeur backend d'un MVP de réseau social, livré en 3 mois"
+        "title": "Backend d'un MVP de réseau social, livré en 3 mois"
       }
     ],
     "description": "Le contexte, mon rôle, ce qui a été livré.",
@@ -109,7 +110,7 @@
       "phases": [
         {
           "items": [
-            "Choix d'architecture (Next.js, GraphQL, MongoDB Atlas) et cadrage des besoins avec le client",
+            "Cadrage des besoins avec le client et choix d'architecture (Next.js, GraphQL, MongoDB Atlas)",
             "Démos régulières pour valider chaque fonctionnalité",
             "Onboarding d'un développeur, revues de code et bonnes pratiques"
           ],
@@ -144,25 +145,25 @@
     "formTitle": "Écrire un message",
     "invalidEmail": "Saisissez une adresse email valide, par exemple nom@domaine.com",
     "kicker": "07 / Contact",
-    "lead": "Parlons du contexte, des enjeux techniques et du rôle attendu.",
+    "lead": "Parlons du contexte, du besoin et de l'équipe à rejoindre.",
     "message": "Message",
     "messageSent": "Votre message a été envoyé !\nJe vous répondrai dans les plus brefs délais à l'adresse e-mail fournie : {email}",
     "name": "Nom",
     "optional": "(facultatif)",
     "placeholderCompanyName": "Mon entreprise",
     "placeholderEmail": "email@domaine.com",
-    "placeholderMessage": "Bonjour, nous cherchons un Tech Lead pour notre produit. Êtes-vous disponible pour en parler ?",
+    "placeholderMessage": "Bonjour, nous cherchons un développeur full stack senior. Êtes-vous disponible ?",
     "placeholderName": "Maxime Dupont",
     "recaptchaRequired": "Veuillez valider le reCAPTCHA avant d'envoyer votre message",
     "required": "Ce champ est obligatoire",
     "submit": "Envoyer le message",
     "timezoneLabel": "fuseau",
     "timezoneValue": "GMT+1 (heure de Paris)",
-    "title": "Un produit à cadrer, une équipe à faire avancer ?"
+    "title": "Un sujet à prendre en charge, une équipe à renforcer ?"
   },
   "Experience": {
     "asideLabel": "Formation et profil",
-    "domains": ["E-santé réglementée", "Aviation", "IA", "AdTech", "TravelTech", "Banque"],
+    "domains": ["E-santé réglementée", "IA", "Banque", "Aviation", "AdTech", "TravelTech"],
     "domainsTitle": "Domaines",
     "education": [
       {
@@ -180,7 +181,7 @@
         {
           "company": "Bloom Care",
           "period": "2026",
-          "text": "Pilotage de la mise en conformité Ségur d'un ERP IA-natif"
+          "text": "Prise en charge de la mise en conformité Ségur d'un ERP IA-natif"
         },
         {
           "company": "Linkup",
@@ -195,28 +196,28 @@
         {
           "company": "Loopaero",
           "period": "2023 → 2025",
-          "text": "Tech Lead d'un SaaS de réservation de jets privés, construit de zéro"
+          "text": "Lead développeur d'un SaaS de réservation de jets privés, construit de zéro"
         }
       ],
       "period": "2023 → 2026",
-      "subtitle": "Startups et scale-ups : SaaS, e-santé, IA, aviation · en remote",
-      "title": "Tech Lead & lead développeur freelance"
+      "subtitle": "Startups : SaaS, e-santé, IA, aviation · en remote",
+      "title": "Développeur Full Stack Senior freelance"
     },
     "jobs": [
       {
         "period": "2022 → 2023",
         "subtitle": "Chance · Coaching carrière, plus de 7 000 utilisateurs",
-        "title": "Développeur Fullstack Senior"
+        "title": "Développeur Full Stack Senior"
       },
       {
         "period": "2019 → 2022",
         "subtitle": "Ogury · AdTech, plus d'un milliard de requêtes par mois, référent OMID de l'équipe",
-        "title": "Développeur Fullstack"
+        "title": "Développeur Full Stack"
       },
       {
         "period": "2016 → 2019",
         "subtitle": "Amadeus, puis Sermes · TravelTech, distribution de matériel électrique",
-        "title": "Ingénieur Fullstack"
+        "title": "Développeur Full Stack"
       },
       {
         "period": "2012 → 2015",
@@ -234,31 +235,16 @@
     "rows": [
       {
         "items": [
-          "Cadrage des besoins",
-          "Estimation & priorisation",
-          "Revues de code",
-          "Mentoring & onboarding",
-          "Démos client",
-          "Documentation technique",
-          "Agile / Scrum"
-        ],
-        "label": "Leadership technique"
-      },
-      {
-        "items": ["Clean Architecture", "DDD", "CQRS", "Event-driven (Kafka)", "Microservices"],
-        "label": "Architecture"
-      },
-      {
-        "items": [
           "TypeScript",
           "Node.js",
           "NestJS",
           "PostgreSQL",
+          "SQL",
           "MongoDB",
-          "GraphQL",
           "Prisma",
           "Redis",
-          "Python"
+          "Python",
+          "Databricks"
         ],
         "label": "Backend & données"
       },
@@ -267,29 +253,53 @@
         "label": "Frontend & back-offices"
       },
       {
+        "items": [
+          "Clean Architecture",
+          "DDD",
+          "API REST",
+          "GraphQL",
+          "CQRS",
+          "Event-driven (Kafka)",
+          "Microservices"
+        ],
+        "label": "Architecture & API"
+      },
+      {
+        "items": ["Claude Code", "GitHub Copilot", "Intégration de LLM", "OpenAI function calling"],
+        "label": "IA"
+      },
+      {
+        "items": ["Docker", "CI/CD", "GitHub Actions", "Terraform", "AWS"],
+        "label": "Cloud & DevOps"
+      },
+      {
+        "items": ["Jest", "Vitest", "Playwright", "Sentry", "Datadog"],
+        "label": "Tests & monitoring"
+      },
+      {
         "items": ["OpenID Connect", "SSO", "Better Auth", "Auth0", "RGPD"],
         "label": "Sécurité & identité"
       },
       {
-        "items": ["Docker", "CI/CD", "GitHub Actions", "Terraform", "AWS"],
-        "label": "Livraison"
-      },
-      {
-        "items": ["Jest", "Vitest", "Playwright", "Sentry", "Datadog"],
-        "label": "Qualité"
-      },
-      {
-        "items": ["Claude Code", "GitHub Copilot", "Intégration de LLM"],
-        "label": "IA"
+        "items": [
+          "Analyse du besoin",
+          "Estimation & priorisation",
+          "Revues de code",
+          "Mentoring & onboarding",
+          "Démos client",
+          "Documentation technique",
+          "Agile / Scrum"
+        ],
+        "label": "Méthodes & équipe"
       }
     ],
     "title": "Méthodes et technologies"
   },
   "Hero": {
-    "available": "Disponible pour une mission Tech Lead",
+    "available": "Disponible pour une mission freelance",
     "card": [
-      { "label": "rôle", "value": "Tech Lead · Lead dev" },
-      { "label": "stack", "value": "TypeScript · NestJS · React" },
+      { "label": "rôle", "value": "Full Stack Senior" },
+      { "label": "stack", "value": "Node.js · TypeScript · React" },
       { "label": "base", "value": "Strasbourg, France" },
       { "label": "langues", "value": "FR · EN (TOEIC 930)" }
     ],
@@ -306,21 +316,24 @@
     "clientsTitle": "Ils m'ont fait confiance",
     "ctaPrimary": "Réserver un appel découverte",
     "ctaSecondary": "Voir les études de cas",
-    "lead": "Tech Lead, plus de 10 ans de développement dont 7 en startups et scale-ups. Choix d'architecture, cadrage des besoins avec le client, revues de code et encadrement, mise en production. Stack TypeScript : Node.js, NestJS, React, PostgreSQL.",
+    "lead": "Dix ans d'expérience dont sept en startups, dans des secteurs comme la santé, l'IA ou la banque. Je m'intègre vite dans une équipe déjà en place et j'avance en autonomie, du besoin métier à la mise en production. J'utilise l'IA au quotidien comme un outil de développement, en gardant le contrôle sur ce que je livre.",
     "location": "Strasbourg · remote ou sur site",
     "photoAlt": "Portrait d'Adrien Guesnel en veste et chemise blanche, bras croisés, souriant",
     "socialLabel": "Profils en ligne",
     "stats": [
-      { "label": "de développement, dont 7 en startups et scale-ups", "value": "10+ ans" },
-      { "label": "de responsabilité technique d'un SaaS construit de zéro", "value": "2+ ans" }
+      { "label": "d'expérience en développement, dont 7 en startups", "value": "10 ans" },
+      {
+        "label": "sur un SaaS construit de zéro, du cadrage à la mise en production",
+        "value": "2+ ans"
+      }
     ],
     "statsLabel": "Chiffres clés",
-    "title": "Un Tech Lead qui fait partie de <accent>l'équipe</accent>, l'accompagne et l'aide à grandir."
+    "title": "Un développeur full stack senior qui prend vos sujets <accent>de bout en bout</accent>."
   },
   "Home": {
     "seo": {
-      "description": "Tech Lead freelance TypeScript (Node.js, NestJS, React, PostgreSQL) basé à Strasbourg. Architecture, cadrage, revues de code et mise en production de produits SaaS.",
-      "title": "Adrien Guesnel · Tech Lead freelance TypeScript"
+      "description": "Développeur full stack senior freelance (Node.js, TypeScript, React). Dix ans d'expérience dont sept en startups, du besoin métier à la mise en production.",
+      "title": "Adrien Guesnel · Développeur Full Stack Senior freelance"
     },
     "skipToMainContent": "Aller au contenu principal"
   },

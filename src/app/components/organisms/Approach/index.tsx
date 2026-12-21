@@ -14,7 +14,7 @@ interface ApproachCard {
   proof: string;
 }
 
-const ICONS = [Cube, TaskList, Group, ShieldCheck];
+const ICONS = [Group, TaskList, Cube, ShieldCheck];
 
 export default function Approach() {
   const t = useTranslations("Approach");
