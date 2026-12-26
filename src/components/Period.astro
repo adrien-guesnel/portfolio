@@ -1,0 +1,18 @@
+---
+interface Props {
+  value: string;
+  to: string;
+}
+const { value, to } = Astro.props;
+const [start, end] = value.split(" → ");
+---
+
+{start}{
+  end && (
+    <Fragment>
+      {" "}
+      <span aria-hidden="true">→</span>
+      <span class="sr-only">{to}</span> {end}
+    </Fragment>
+  )
+}

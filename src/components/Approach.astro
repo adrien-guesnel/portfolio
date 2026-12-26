@@ -1,0 +1,32 @@
+---
+import type { Messages } from "../lib/i18n";
+
+interface Props {
+  t: Messages;
+}
+const { t } = Astro.props;
+---
+
+<section id="approach">
+  <div class="wrap">
+    <h2 data-reveal>{t.approach.title}</h2>
+    <ul class="strengths" role="list">
+      {
+        t.approach.strengths.map((strength) => (
+          <li data-reveal>
+            <h3>{strength.title}</h3>
+            <p class="soft">{strength.text}</p>
+            <figure>
+              <blockquote>
+                {t.a11y.openQuote}{strength.quote}{t.a11y.closeQuote}
+              </blockquote>
+              <figcaption>
+                <strong>{strength.person}</strong>, <span class="soft">{strength.role}</span>
+              </figcaption>
+            </figure>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

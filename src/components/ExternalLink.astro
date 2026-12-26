@@ -1,0 +1,18 @@
+---
+interface Props {
+  href: string;
+  newTab: string;
+  class?: string;
+  event?: string;
+  eventProps?: Record<string, string>;
+}
+const { href, newTab, class: className, event, eventProps } = Astro.props;
+---
+
+<a
+  href={href}
+  class={className}
+  target="_blank"
+  rel="noreferrer"
+  data-event={event}
+  data-event-props={eventProps && JSON.stringify(eventProps)}><slot /><span class="sr-only">{" "}{newTab}</span></a>

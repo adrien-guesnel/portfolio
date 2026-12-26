@@ -9,15 +9,6 @@
       "type": "node",
       "console": "integratedTerminal",
       "cwd": "${workspaceFolder}"
-    },
-    {
-      "name": "Storybook dev",
-      "request": "launch",
-      "runtimeArgs": ["storybook"],
-      "runtimeExecutable": "pnpm",
-      "type": "node",
-      "console": "integratedTerminal",
-      "cwd": "${workspaceFolder}"
     }
   ]
 }

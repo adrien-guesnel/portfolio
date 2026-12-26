@@ -1,0 +1,10 @@
+{
+  "name": "Adrien Guesnel · Freelance Senior Full Stack Developer",
+  "short_name": "Adrien Guesnel",
+  "description": "Portfolio of Adrien Guesnel, freelance senior full stack developer (Node.js, TypeScript, React).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [{ "src": "/favicon.ico", "sizes": "128x128", "type": "image/x-icon" }]
+}
