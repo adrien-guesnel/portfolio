@@ -1,23 +1,11 @@
-FROM node:26-alpine AS base
+FROM node:26-alpine AS builder
 WORKDIR /app
-ENV NEXT_TELEMETRY_DISABLED=1
-
-FROM base AS pnpm
+ENV ASTRO_TELEMETRY_DISABLED=1
 # Node >= 25 no longer bundles corepack.
 RUN npm install -g corepack@0.36.0 \
     && corepack enable pnpm
-
-FROM pnpm AS deps
-RUN apk add --no-cache libc6-compat
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
-RUN pnpm i --frozen-lockfile
-
-FROM pnpm AS builder
-# NEXT_PUBLIC_* values are inlined into the client bundle at build time, so the
-# reCAPTCHA site key has to reach `next build` here; setting it at runtime is a no-op.
-ARG NEXT_PUBLIC_GOOGLE_RECAPTCHA_SITE
-ENV NEXT_PUBLIC_GOOGLE_RECAPTCHA_SITE=$NEXT_PUBLIC_GOOGLE_RECAPTCHA_SITE
-COPY --from=deps /app/node_modules ./node_modules
+RUN pnpm install --frozen-lockfile --ignore-scripts
 COPY . .
 ARG APP_VERSION
 ARG BUILD_DATE
@@ -27,27 +15,19 @@ ENV APP_VERSION=$APP_VERSION \
     GIT_SHA=$GIT_SHA
 RUN pnpm run build
 
-FROM base AS runner
-ENV NODE_ENV="production"
+FROM caddy:2-alpine
 
 LABEL org.opencontainers.image.title="portfolio" \
-      org.opencontainers.image.description="Adrien Guesnel — Portfolio Next.js" \
+      org.opencontainers.image.description="Adrien Guesnel, static portfolio" \
       org.opencontainers.image.source="https://github.com/adrienguesnel/portfolio"
 
-RUN addgroup --system --gid 1001 nodejs \
-    && adduser --system --uid 1001 nextjs \
-    && mkdir .next \
-    && chown nextjs:nodejs .next
+# The binary ships with cap_net_bind_service, which makes it fail to start under a pod that drops
+# all capabilities. Port 3000 does not need it.
+RUN setcap -r /usr/bin/caddy
 
-COPY --from=builder /app/public ./public
-COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
-COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
+COPY Caddyfile /etc/caddy/Caddyfile
+COPY --from=builder /app/dist /srv
 
-USER nextjs
+USER 1001
 
 EXPOSE 3000
-
-ENV PORT=3000
-ENV HOSTNAME="0.0.0.0"
-
-CMD ["node", "server.js"]

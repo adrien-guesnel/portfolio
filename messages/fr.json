@@ -1,0 +1,247 @@
+{
+  "seo": {
+    "title": "Adrien Guesnel · Développeur Full Stack Senior freelance",
+    "description": "Développeur full stack senior freelance (Node.js, TypeScript, React). Dix ans d'expérience dont sept en startups, du besoin métier à la mise en production."
+  },
+  "a11y": {
+    "skip": "Aller au contenu principal",
+    "newTab": "(nouvel onglet)",
+    "to": "à",
+    "openQuote": "« ",
+    "closeQuote": " »",
+    "home": "Adrien Guesnel, accueil",
+    "mainNavigation": "Navigation principale",
+    "menu": "Menu",
+    "darkTheme": "Thème sombre",
+    "social": "Réseaux sociaux",
+    "otherLanguage": "English version"
+  },
+  "nav": {
+    "approach": "Approche",
+    "caseStudies": "Réalisations",
+    "experience": "Parcours",
+    "expertise": "Expertises",
+    "contact": "Contact"
+  },
+  "meet": "Échanger en visio",
+  "hero": {
+    "available": "Disponible pour une mission freelance",
+    "location": "À distance, sur site dans le Bas-Rhin, ou 2 jours par semaine à Paris ou Lyon",
+    "title": "Je comprends votre métier, je m'adapte à votre équipe et je livre.",
+    "lead": "Développeur full stack senior, dix ans d'expérience. En freelance depuis 2023 : aviation privée, santé, IA, réseau social.",
+    "caseStudies": "Voir les études de cas",
+    "portraitAlt": "Portrait d'Adrien Guesnel en veste et chemise blanche, bras croisés, souriant",
+    "clientsTitle": "Ils m'ont fait confiance",
+    "clients": [
+      "Bloom Care",
+      "Linkup",
+      "Loopaero",
+      "TellDem",
+      "Chance",
+      "Ogury",
+      "Amadeus",
+      "Natixis"
+    ]
+  },
+  "approach": {
+    "title": "Ce que dix ans de missions m'ont appris à faire",
+    "strengths": [
+      {
+        "title": "Comprendre le besoin métier",
+        "text": "Chez Bloom Care, un logiciel de santé devait devenir conforme au référentiel Ségur. J'ai d'abord étudié le référentiel, repéré les écarts, puis estimé et priorisé les développements. Le code est venu après.",
+        "quote": "Il écoute, questionne et accompagne la réflexion produit en y apportant sa connaissance d'ingénieur, toujours avec bienveillance et intelligence.",
+        "person": "Vincent B.",
+        "role": "Product Designer, Chance"
+      },
+      {
+        "title": "M'adapter à l'équipe et au contexte",
+        "text": "Chez Linkup, j'ai rejoint une équipe en place pour refaire l'authentification. Elle a été livrée en 2 semaines, sans interruption pour les comptes existants. La mission a ensuite été prolongée sur un autre sujet, la gestion des clés API.",
+        "quote": "Adrien s'est intégré facilement dans les process de l'équipe.",
+        "person": "Laurent G.",
+        "role": "Co-founder & CPTO, Bloom Care"
+      },
+      {
+        "title": "Réaliser, jusqu'à la mise en production",
+        "text": "Chez Loopaero, tout était à construire. J'ai cadré le besoin avec le client, montré l'avancement dans des démos régulières et livré la première version en 9 mois. J'ai aussi accueilli un développeur sur le projet.",
+        "quote": "Adrien a très vite compris les enjeux et les besoins, puis a su développer et livrer très rapidement.",
+        "person": "Antoine K.",
+        "role": "CEO, Jedha"
+      }
+    ]
+  },
+  "caseStudies": {
+    "title": "Études de cas",
+    "listLabel": "Missions",
+    "need": "Le besoin",
+    "role": "Mon rôle",
+    "result": "Le résultat",
+    "items": [
+      {
+        "key": "loopaero",
+        "company": "Loopaero",
+        "sector": "Aviation",
+        "period": "2023 → 2025",
+        "title": "Un SaaS de réservation de jets privés, construit de zéro",
+        "need": "Créer de zéro un service de réservation de jets privés.",
+        "role": "Lead développeur : cadrage avec le client, démos régulières, accompagnement d'un développeur.",
+        "result": "MVP livré en 9 mois, puis base de données migrée et backend consolidé.",
+        "tags": "Next.js, NestJS, GraphQL, PostgreSQL, Stripe",
+        "imageAlt": "Page d'accueil de la plateforme Loopaero",
+        "url": "https://loop-aero.com",
+        "linkLabel": "Voir loop-aero.com"
+      },
+      {
+        "key": "bloom-care",
+        "company": "Bloom Care",
+        "sector": "E-santé",
+        "period": "2026",
+        "title": "Mise en conformité Ségur d'un ERP IA-natif, prise en charge de bout en bout",
+        "need": "Mettre un ERP de santé en conformité avec le référentiel Ségur.",
+        "role": "Analyse, estimation, priorisation et développement, avec l'équipe et les interlocuteurs institutionnels.",
+        "result": "Évolutions requises développées, intégration de Pro Santé Connect, MSSanté et INSi préparée.",
+        "tags": "Node.js, React, PostgreSQL, Clean Architecture",
+        "imageAlt": "Logo Bloom Care",
+        "url": "",
+        "linkLabel": ""
+      },
+      {
+        "key": "linkup",
+        "company": "Linkup",
+        "sector": "IA",
+        "period": "2026",
+        "title": "Refonte de l'authentification livrée en 2 semaines",
+        "need": "Refondre l'authentification sans interrompre les comptes existants.",
+        "role": "Conception et développement au sein de l'équipe : sessions, SSO, reprise des comptes.",
+        "result": "Livré en 2 semaines, puis mission prolongée sur la gestion des clés API.",
+        "tags": "NestJS, React, Better Auth",
+        "imageAlt": "Logo Linkup",
+        "url": "",
+        "linkLabel": ""
+      },
+      {
+        "key": "telldem",
+        "company": "TellDem",
+        "sector": "Réseau social",
+        "period": "2025",
+        "title": "Backend d'un MVP de réseau social, livré en 3 mois",
+        "need": "Doter un nouveau réseau social de son backend.",
+        "role": "Lead développeur backend, de la conception au déploiement.",
+        "result": "MVP livré en 3 mois, avec un back-office de modération.",
+        "tags": "NestJS, Prisma, PostgreSQL",
+        "imageAlt": "Aperçu de l'application TellDem",
+        "url": "",
+        "linkLabel": ""
+      }
+    ]
+  },
+  "experience": {
+    "title": "Dix ans de production, de la banque à l'IA",
+    "jobs": [
+      {
+        "period": "2023 → 2026",
+        "title": "Développeur Full Stack Senior freelance",
+        "text": "Startups : SaaS, e-santé, IA, aviation, en remote"
+      },
+      {
+        "period": "2022 → 2023",
+        "title": "Développeur Full Stack Senior",
+        "text": "Chance, coaching carrière, plus de 7 000 utilisateurs"
+      },
+      {
+        "period": "2019 → 2022",
+        "title": "Développeur Full Stack",
+        "text": "Ogury, AdTech, plus d'un milliard de requêtes par mois, référent OMID de l'équipe"
+      },
+      {
+        "period": "2016 → 2019",
+        "title": "Développeur Full Stack",
+        "text": "Amadeus, puis Sermes : TravelTech, distribution de matériel électrique"
+      },
+      {
+        "period": "2012 → 2015",
+        "title": "Ingénieur informatique en alternance",
+        "text": "Natixis, pilotage d'un projet de 50 jours/homme en équipe de 3"
+      }
+    ],
+    "profile": [
+      {
+        "title": "Formation",
+        "lines": [
+          "Diplôme d'ingénieur informatique, ENSICAEN (sécurité des systèmes et monétique)",
+          "DUT Réseaux & Télécommunications, IUT d'Ifs"
+        ]
+      },
+      {
+        "title": "Domaines",
+        "lines": ["E-santé réglementée, IA, banque, aviation, AdTech, TravelTech"]
+      },
+      {
+        "title": "Langues",
+        "lines": ["Français, langue maternelle", "Anglais courant (TOEIC 930)"]
+      }
+    ]
+  },
+  "expertise": {
+    "title": "Méthodes et technologies",
+    "rows": [
+      {
+        "label": "Méthodes & équipe",
+        "text": "Analyse du besoin, estimation et priorisation, démos client, mentoring et onboarding, revues de code, documentation, Agile / Scrum"
+      },
+      {
+        "label": "Backend & données",
+        "text": "TypeScript, Node.js, NestJS, PostgreSQL, SQL, MongoDB, Prisma, Redis, Python, Databricks"
+      },
+      {
+        "label": "Frontend & back-offices",
+        "text": "React, Next.js, Tailwind CSS, Storybook, Retool"
+      },
+      {
+        "label": "Architecture & API",
+        "text": "Clean Architecture, DDD, API REST, GraphQL, CQRS, Event-driven (Kafka), Microservices"
+      },
+      {
+        "label": "IA",
+        "text": "Claude Code, GitHub Copilot, Intégration de LLM, OpenAI function calling"
+      },
+      {
+        "label": "Cloud & DevOps",
+        "text": "Docker, CI/CD, GitHub Actions, Terraform, AWS"
+      },
+      {
+        "label": "Tests & monitoring",
+        "text": "Jest, Vitest, Playwright, Sentry, Datadog"
+      },
+      {
+        "label": "Sécurité & identité",
+        "text": "OpenID Connect, SSO, Better Auth, Auth0, RGPD"
+      }
+    ]
+  },
+  "articles": {
+    "title": "Articles techniques",
+    "items": [
+      {
+        "title": "Comment j'ai remplacé eslint/prettier par biome, et pourquoi vous devriez faire pareil",
+        "meta": "Outillage, 3 min"
+      },
+      {
+        "title": "Déployez votre première app sur Kubernetes avec OpenTofu",
+        "meta": "DevOps, 4 min"
+      },
+      {
+        "title": "L'autocomplétion IA 100% locale dans Zed, c'est maintenant possible avec Zeta 2.1",
+        "meta": "IA, 3 min"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Un sujet à prendre en charge, une équipe à renforcer ?",
+    "lead": "Parlons du contexte, du besoin et de l'équipe à rejoindre. Je travaille à distance, me déplace dans le Bas-Rhin et peux passer 2 jours par semaine à Paris ou Lyon.",
+    "linkedin": "M'écrire sur LinkedIn"
+  },
+  "footer": {
+    "release": "v{version}",
+    "build": "{channel} · build du {date} UTC"
+  }
+}

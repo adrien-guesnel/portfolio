@@ -1,0 +1,18 @@
+---
+import type { Messages } from "../lib/i18n";
+import { MEET_URL } from "../lib/constants";
+import ExternalLink from "./ExternalLink.astro";
+
+interface Props {
+  t: Messages;
+  source: string;
+}
+const { t, source } = Astro.props;
+---
+
+<ExternalLink
+  href={MEET_URL}
+  newTab={t.a11y.newTab}
+  class="button"
+  event="Book Discovery Call Clicked"
+  eventProps={{ source }}>{t.meet}</ExternalLink>

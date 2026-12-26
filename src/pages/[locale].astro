@@ -1,0 +1,49 @@
+---
+import type { Locale } from "../lib/i18n";
+import Approach from "../components/Approach.astro";
+import Articles from "../components/Articles.astro";
+import CaseStudies from "../components/CaseStudies.astro";
+import Contact from "../components/Contact.astro";
+import Experience from "../components/Experience.astro";
+import Expertise from "../components/Expertise.astro";
+import Footer from "../components/Footer.astro";
+import Header from "../components/Header.astro";
+import Hero from "../components/Hero.astro";
+import Base from "../layouts/Base.astro";
+import { getMessages, LOCALES } from "../lib/i18n";
+
+export function getStaticPaths() {
+  return LOCALES.map((locale) => ({ params: { locale } }));
+}
+
+const locale = Astro.params.locale as Locale;
+const t = getMessages(locale);
+const url = (path: string) => new URL(path, Astro.site).href;
+---
+
+<Base lang={locale} title={t.seo.title} description={t.seo.description}>
+  <Fragment slot="head">
+    <link rel="canonical" href={url(locale)} />
+    {LOCALES.map((l) => <link rel="alternate" hreflang={l} href={url(l)} />)}
+    <link rel="alternate" hreflang="x-default" href={url("fr")} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={url(locale)} />
+    <meta property="og:title" content={t.seo.title} />
+    <meta property="og:description" content={t.seo.description} />
+  </Fragment>
+  <a class="skip" href="#main-content">{t.a11y.skip}</a>
+  <Header t={t} locale={locale} />
+  <main id="main-content" tabindex="-1">
+    <Hero t={t} />
+    <Approach t={t} />
+    <CaseStudies t={t} />
+    <Experience t={t} />
+    <Expertise t={t} />
+    <Articles t={t} />
+    <Contact t={t} />
+  </main>
+  <Footer t={t} />
+</Base>
+<script>
+  import "../scripts/home.ts";
+</script>

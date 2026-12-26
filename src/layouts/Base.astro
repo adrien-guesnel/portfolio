@@ -1,0 +1,69 @@
+---
+import "../styles/global.css";
+
+import geist from "../assets/fonts/geist-latin.woff2?url";
+import { THEME_COLORS } from "../lib/constants";
+
+interface Props {
+  lang: string;
+  title: string;
+  description?: string;
+}
+const { lang, title, description } = Astro.props;
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content={THEME_COLORS.light} />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content={THEME_COLORS.dark} />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/apple-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preload" href={geist} as="font" type="font/woff2" crossorigin />
+    <slot name="head" />
+    <script is:inline define:vars={{ THEME_COLORS }}>
+      document.documentElement.classList.add("js");
+      try {
+        const theme = localStorage.getItem("data-theme");
+        if (theme === "light" || theme === "dark") {
+          document.documentElement.dataset.theme = theme;
+          for (const meta of document.querySelectorAll('meta[name="theme-color"]')) {
+            meta.content = THEME_COLORS[theme];
+          }
+        }
+      } catch {}
+    </script>
+    <script is:inline>
+      if (!["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window.plausible =
+          window.plausible ||
+          function () {
+            (window.plausible.q = window.plausible.q || []).push(arguments);
+          };
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
+        for (const [src, domain] of [
+          [
+            "https://analytics.aguesnel.fr/js/script.hash.outbound-links.pageview-props.tagged-events.js",
+            location.hostname,
+          ],
+          ["https://www.googletagmanager.com/gtm.js?id=GTM-PNCB69TF"],
+        ]) {
+          const script = document.createElement("script");
+          script.async = true;
+          script.src = src;
+          if (domain) script.dataset.domain = domain;
+          document.head.append(script);
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

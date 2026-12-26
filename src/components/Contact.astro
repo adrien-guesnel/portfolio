@@ -1,0 +1,32 @@
+---
+import type { Messages } from "../lib/i18n";
+import { LINKEDIN_URL } from "../lib/constants";
+import ExternalLink from "./ExternalLink.astro";
+import Logo from "./Logo.astro";
+import MeetButton from "./MeetButton.astro";
+
+interface Props {
+  t: Messages;
+}
+const { t } = Astro.props;
+---
+
+<section id="contact" class="follows">
+  <div class="wrap">
+    <div class="contact" data-reveal>
+      <div>
+        <h2>{t.contact.title}</h2>
+        <p class="soft">{t.contact.lead}</p>
+        <div class="actions">
+          <MeetButton t={t} source="contact" />
+          <ExternalLink
+            href={LINKEDIN_URL}
+            newTab={t.a11y.newTab}
+            class="button ghost"
+            event="Outbound: LinkedIn">{t.contact.linkedin}</ExternalLink>
+        </div>
+      </div>
+      <Logo class="logo is-large" />
+    </div>
+  </div>
+</section>

@@ -1,1 +1,12 @@
-pnpm exec commitlint --edit "$1"
+types="build|chore|ci|docs|feat|fix|perf|refactor|revert|style|test"
+message=$(grep -v '^#' "$1" | sed '/^[[:space:]]*$/d')
+
+if ! printf '%s\n' "$message" | head -n 1 | grep -qE "^(Merge |($types)(\([^)]+\))?!?: .+)"; then
+  echo "The subject must follow Conventional Commits: type(scope): subject"
+  exit 1
+fi
+
+if ! printf '%s\n' "$message" | head -n 1 | grep -q '^Merge ' && [ "$(printf '%s\n' "$message" | wc -l)" -gt 1 ]; then
+  echo "The commit message must be a single subject line, without body or footer"
+  exit 1
+fi
