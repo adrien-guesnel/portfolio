@@ -18,6 +18,11 @@
 /dist/
 /.astro/
 
+# leftovers of the former Next.js build
+/.next/
+next-env.d.ts
+*.tsbuildinfo
+
 # misc
 .DS_Store
 *.pem

@@ -82,6 +82,9 @@ function initTabs() {
   tabs.forEach((tab, i) => {
     tab.addEventListener("click", () => select(i));
     tab.addEventListener("keydown", (event) => {
+      if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) {
+        return;
+      }
       const target = {
         ArrowDown: i + 1,
         ArrowRight: i + 1,
