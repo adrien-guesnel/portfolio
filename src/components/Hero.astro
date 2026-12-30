@@ -1,0 +1,64 @@
+---
+import type { Messages } from "../lib/i18n";
+import portraitDark from "../assets/img/portrait-dark.webp";
+import portraitLight from "../assets/img/portrait-light.webp";
+import MeetButton from "./MeetButton.astro";
+
+interface Props {
+  t: Messages;
+}
+const { t } = Astro.props;
+const words = t.hero.title.replace(/\.$/, "").split(" ");
+const portraits = [
+  { image: portraitLight, class: "on-light" },
+  { image: portraitDark, class: "on-dark" },
+];
+---
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="availability rise">
+        {t.hero.available}
+        <span class="soft">{t.hero.location}</span>
+      </p>
+      <h1>
+        {
+          words.map((word, i) => (
+            <Fragment>
+              <span class="word" style={`--i:${i}`}>
+                {word}
+                {i === words.length - 1 && <span class="dot">.</span>}
+              </span>{" "}
+            </Fragment>
+          ))
+        }
+      </h1>
+      <p class="lead rise" style="--delay:450ms">{t.hero.lead}</p>
+      <div class="actions rise" style="--delay:560ms">
+        <MeetButton t={t} source="hero" />
+        <a class="button ghost" href="#case-studies">{t.hero.caseStudies}</a>
+      </div>
+    </div>
+    <div class="portrait rise" style="--delay:200ms">
+      {
+        portraits.map(({ image, class: className }) => (
+          <img
+            class={className}
+            src={image.src}
+            width={image.width}
+            height={image.height}
+            alt={t.hero.portraitAlt}
+            loading="lazy"
+            fetchpriority="high"
+          />
+        ))
+      }
+    </div>
+  </div>
+</section>
+<div class="clients">
+  <ul class="wrap" role="list" aria-label={t.hero.clientsTitle}>
+    {t.hero.clients.map((client) => <li>{client}</li>)}
+  </ul>
+</div>

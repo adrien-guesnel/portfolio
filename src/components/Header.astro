@@ -1,0 +1,54 @@
+---
+import type { Locale, Messages } from "../lib/i18n";
+import { NAV_SECTIONS } from "../lib/constants";
+import { otherLocale } from "../lib/i18n";
+import Logo from "./Logo.astro";
+import MeetButton from "./MeetButton.astro";
+
+interface Props {
+  t: Messages;
+  locale: Locale;
+}
+const { t, locale } = Astro.props;
+const other = otherLocale(locale);
+---
+
+<header class="header">
+  <nav class="wrap" aria-label={t.a11y.mainNavigation}>
+    <a class="brand" href={`/${locale}`} aria-label={t.a11y.home}><Logo />Adrien Guesnel</a>
+    <ul class="links">
+      {NAV_SECTIONS.map(({ key, href }) => <li><a href={href}>{t.nav[key]}</a></li>)}
+    </ul>
+    <a
+      class="round lang"
+      href={`/${other}`}
+      hreflang={other}
+      lang={other}
+      data-event="Language Switched"
+      data-event-props={JSON.stringify({ lang: other })}
+      >{other.toUpperCase()}<span class="sr-only">{" "}({t.a11y.otherLanguage})</span></a>
+    <button class="round" id="theme" type="button" aria-label={t.a11y.darkTheme} aria-pressed="false">
+      <svg width="19" height="19" viewBox="0 0 20 20" aria-hidden="true">
+        <circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
+        <path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"></path>
+      </svg>
+    </button>
+    <MeetButton t={t} source="nav" />
+    <details class="menu" id="menu">
+      <summary class="round" aria-label={t.a11y.menu}>
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 20 20"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          aria-hidden="true"><path d="M3 7h14M3 13h14"></path></svg>
+      </summary>
+      <ul>
+        {NAV_SECTIONS.map(({ key, href }) => <li><a href={href}>{t.nav[key]}</a></li>)}
+      </ul>
+    </details>
+  </nav>
+</header>

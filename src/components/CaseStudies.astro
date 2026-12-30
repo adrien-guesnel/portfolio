@@ -1,0 +1,101 @@
+---
+import type { Messages } from "../lib/i18n";
+import bloomCare from "../assets/img/bloom-care.webp";
+import linkup from "../assets/img/linkup.webp";
+import loopaero from "../assets/img/loopaero.webp";
+import telldem from "../assets/img/telldem.webp";
+import ExternalLink from "./ExternalLink.astro";
+import Period from "./Period.astro";
+
+interface Props {
+  t: Messages;
+}
+const { t } = Astro.props;
+const { items, listLabel, need, role, result, title } = t.caseStudies;
+const visuals: Record<string, { image: ImageMetadata; class: string }> = {
+  loopaero: { image: loopaero, class: "is-wide-right" },
+  "bloom-care": { image: bloomCare, class: "is-logo" },
+  linkup: { image: linkup, class: "is-logo is-beige" },
+  telldem: { image: telldem, class: "is-right" },
+};
+---
+
+<section id="case-studies" class="follows">
+  <div class="wrap">
+    <h2 data-reveal>{title}</h2>
+    <div class="scene">
+      <div class="window" id="window">
+        <div class="tabs" role="tablist" aria-orientation="vertical" aria-label={listLabel}>
+          {
+            items.map((item, i) => (
+              <button
+                type="button"
+                role="tab"
+                id={`tab-${item.key}`}
+                aria-controls={`panel-${item.key}`}
+                aria-selected={i === 0 ? "true" : "false"}
+                tabindex={i === 0 ? 0 : -1}
+              >
+                {item.company}{" "}
+                <span>{item.sector}</span>
+              </button>
+            ))
+          }
+        </div>
+        <div class="panels">
+          {
+            items.map((item, i) => (
+              <div
+                class="panel"
+                role="tabpanel"
+                id={`panel-${item.key}`}
+                aria-labelledby={`tab-${item.key}`}
+                tabindex="0"
+                data-active={i === 0 ? "" : undefined}
+              >
+                <div>
+                  <p class="meta">
+                    {item.company}, <Period value={item.period} to={t.a11y.to} />
+                  </p>
+                  <h3>{item.title}</h3>
+                  <dl>
+                    {[
+                      [need, item.need],
+                      [role, item.role],
+                      [result, item.result],
+                    ].map(([label, text], k) => (
+                      <div style={`--i:${k + 2}`}>
+                        <dt>{label}</dt>
+                        <dd>{text}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                  <p class="meta tags">{item.tags}</p>
+                  {item.url && (
+                    <ExternalLink
+                      href={item.url}
+                      newTab={t.a11y.newTab}
+                      event="Project Card Clicked"
+                      eventProps={{ project: item.company, link: item.url }}
+                    >
+                      {item.linkLabel}
+                    </ExternalLink>
+                  )}
+                </div>
+                <div class:list={["visual", visuals[item.key].class]}>
+                  <img
+                    src={visuals[item.key].image.src}
+                    width={visuals[item.key].image.width}
+                    height={visuals[item.key].image.height}
+                    alt={item.imageAlt}
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

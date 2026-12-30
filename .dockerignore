@@ -4,8 +4,8 @@ node_modules
 web_modules/
 
 # Build output (rebuilt inside Docker)
-.next
-out
+dist
+.astro
 
 # Version control
 .git
@@ -50,8 +50,11 @@ docker-compose*
 .husky
 CLAUDE.md
 README.md
-LICENSE
+/LICENSE
+DESIGN.md
+.claude
+e2e
+playwright.config.ts
+playwright-report
+test-results
 
-# Storybook (not needed in production)
-.storybook
-storybook-static

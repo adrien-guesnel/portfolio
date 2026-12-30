@@ -33,7 +33,7 @@ jobs:
       - name: 🕵️‍♂️ Verify i18n-keys
         run: pnpm i18n-check
 
-      - name: 🕵️‍♂️ Verify next.js build
+      - name: 🕵️‍♂️ Verify build
         run: pnpm build
 
       - name: 📦 Install Playwright Browsers

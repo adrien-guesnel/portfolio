@@ -1,0 +1,247 @@
+{
+  "seo": {
+    "title": "Adrien Guesnel · Freelance Senior Full Stack Developer",
+    "description": "Freelance senior full stack developer (Node.js, TypeScript, React). Ten years of experience, seven of them in startups, from business need to production."
+  },
+  "a11y": {
+    "skip": "Skip to main content",
+    "newTab": "(new tab)",
+    "to": "to",
+    "openQuote": "“",
+    "closeQuote": "”",
+    "home": "Adrien Guesnel, home",
+    "mainNavigation": "Main navigation",
+    "menu": "Menu",
+    "darkTheme": "Dark theme",
+    "social": "Social",
+    "otherLanguage": "Version française"
+  },
+  "nav": {
+    "approach": "Approach",
+    "caseStudies": "Work",
+    "experience": "Experience",
+    "expertise": "Expertises",
+    "contact": "Contact"
+  },
+  "meet": "Meet by video call",
+  "hero": {
+    "available": "Available for a freelance engagement",
+    "location": "Remote, on site around Strasbourg, or 2 days a week in Paris or Lyon",
+    "title": "I understand your business, I adapt to your team and I deliver.",
+    "lead": "Senior full stack developer, ten years of experience. Freelance since 2023: private aviation, healthcare, AI, social network.",
+    "caseStudies": "See the case studies",
+    "portraitAlt": "Portrait of Adrien Guesnel in a blazer and white shirt, arms crossed, smiling",
+    "clientsTitle": "They trusted me",
+    "clients": [
+      "Bloom Care",
+      "Linkup",
+      "Loopaero",
+      "TellDem",
+      "Chance",
+      "Ogury",
+      "Amadeus",
+      "Natixis"
+    ]
+  },
+  "approach": {
+    "title": "What ten years of projects taught me to do",
+    "strengths": [
+      {
+        "title": "Understand the business need",
+        "text": "At Bloom Care, a healthcare application had to comply with the French Ségur requirements. I first studied the requirements, identified the gaps, then estimated and prioritised the developments. The code came after.",
+        "quote": "He listens, challenges, and supports the product thinking while bringing his engineering mindset, always with kindness and intelligence.",
+        "person": "Vincent B.",
+        "role": "Product Designer, Chance"
+      },
+      {
+        "title": "Adapt to the team and the context",
+        "text": "At Linkup, I joined an existing team to rebuild the authentication. It was delivered in 2 weeks, without disruption for existing accounts. The engagement was then extended to another topic, API key management.",
+        "quote": "Adrien fitted easily into the team's processes.",
+        "person": "Laurent G.",
+        "role": "Co-founder & CPTO, Bloom Care"
+      },
+      {
+        "title": "Deliver, all the way to production",
+        "text": "At Loopaero, everything had to be built. I scoped the need with the client, showed progress in regular demos and delivered the first version in 9 months. I also onboarded a developer on the project.",
+        "quote": "He grasped the stakes and needs very quickly, then delivered the work at pace.",
+        "person": "Antoine K.",
+        "role": "CEO, Jedha"
+      }
+    ]
+  },
+  "caseStudies": {
+    "title": "Case studies",
+    "listLabel": "Projects",
+    "need": "The need",
+    "role": "My role",
+    "result": "The result",
+    "items": [
+      {
+        "key": "loopaero",
+        "company": "Loopaero",
+        "sector": "Aviation",
+        "period": "2023 → 2025",
+        "title": "A private jet booking SaaS, built from scratch",
+        "need": "Create a private jet booking service from scratch.",
+        "role": "Lead developer: scoping with the client, regular demos, onboarding of a developer.",
+        "result": "MVP delivered in 9 months, then database migrated and backend consolidated.",
+        "tags": "Next.js, NestJS, GraphQL, PostgreSQL, Stripe",
+        "imageAlt": "Homepage of the Loopaero platform",
+        "url": "https://loop-aero.com",
+        "linkLabel": "Visit loop-aero.com"
+      },
+      {
+        "key": "bloom-care",
+        "company": "Bloom Care",
+        "sector": "E-health",
+        "period": "2026",
+        "title": "Ségur compliance of an AI-native ERP, handled end to end",
+        "need": "Bring a healthcare ERP into compliance with the Ségur requirements.",
+        "role": "Analysis, estimation, prioritisation and development, with the team and public-sector stakeholders.",
+        "result": "Required changes developed, Pro Santé Connect, MSSanté and INSi integration prepared.",
+        "tags": "Node.js, React, PostgreSQL, Clean Architecture",
+        "imageAlt": "Bloom Care logo",
+        "url": "",
+        "linkLabel": ""
+      },
+      {
+        "key": "linkup",
+        "company": "Linkup",
+        "sector": "AI",
+        "period": "2026",
+        "title": "Authentication redesign delivered in 2 weeks",
+        "need": "Redesign the authentication without disrupting existing accounts.",
+        "role": "Design and development within the team: sessions, SSO, migration of accounts.",
+        "result": "Delivered in 2 weeks, then an extended engagement on API key management.",
+        "tags": "NestJS, React, Better Auth",
+        "imageAlt": "Linkup logo",
+        "url": "",
+        "linkLabel": ""
+      },
+      {
+        "key": "telldem",
+        "company": "TellDem",
+        "sector": "Social network",
+        "period": "2025",
+        "title": "Backend of a social network MVP, delivered in 3 months",
+        "need": "Give a new social network its backend.",
+        "role": "Backend lead developer, from design to deployment.",
+        "result": "MVP delivered in 3 months, with a moderation back-office.",
+        "tags": "NestJS, Prisma, PostgreSQL",
+        "imageAlt": "Preview of the TellDem app",
+        "url": "",
+        "linkLabel": ""
+      }
+    ]
+  },
+  "experience": {
+    "title": "Ten years in production, from banking to AI",
+    "jobs": [
+      {
+        "period": "2023 → 2026",
+        "title": "Freelance Senior Full Stack Developer",
+        "text": "Startups: SaaS, e-health, AI, aviation, remote"
+      },
+      {
+        "period": "2022 → 2023",
+        "title": "Senior Full Stack Developer",
+        "text": "Chance, career coaching, more than 7,000 users"
+      },
+      {
+        "period": "2019 → 2022",
+        "title": "Full Stack Developer",
+        "text": "Ogury, AdTech, over a billion requests per month, OMID point of contact for the team"
+      },
+      {
+        "period": "2016 → 2019",
+        "title": "Full Stack Developer",
+        "text": "Amadeus, then Sermes: TravelTech, electrical equipment distribution"
+      },
+      {
+        "period": "2012 → 2015",
+        "title": "Apprentice Software Engineer",
+        "text": "Natixis, led a 50 man-day project in a team of 3"
+      }
+    ],
+    "profile": [
+      {
+        "title": "Education",
+        "lines": [
+          "Engineering degree in computer science, ENSICAEN (IT systems security and electronic payment)",
+          "DUT in Networks & Telecommunications, IUT d'Ifs"
+        ]
+      },
+      {
+        "title": "Domains",
+        "lines": ["Regulated e-health, AI, banking, aviation, AdTech, TravelTech"]
+      },
+      {
+        "title": "Languages",
+        "lines": ["French, native", "English, fluent (TOEIC 930)"]
+      }
+    ]
+  },
+  "expertise": {
+    "title": "Methods and technologies",
+    "rows": [
+      {
+        "label": "Methods & teamwork",
+        "text": "Requirements analysis, estimation and prioritisation, client demos, mentoring and onboarding, code reviews, documentation, Agile / Scrum"
+      },
+      {
+        "label": "Backend & data",
+        "text": "TypeScript, Node.js, NestJS, PostgreSQL, SQL, MongoDB, Prisma, Redis, Python, Databricks"
+      },
+      {
+        "label": "Frontend & back-offices",
+        "text": "React, Next.js, Tailwind CSS, Storybook, Retool"
+      },
+      {
+        "label": "Architecture & API",
+        "text": "Clean Architecture, DDD, REST API, GraphQL, CQRS, Event-driven (Kafka), Microservices"
+      },
+      {
+        "label": "AI",
+        "text": "Claude Code, GitHub Copilot, LLM integration, OpenAI function calling"
+      },
+      {
+        "label": "Cloud & DevOps",
+        "text": "Docker, CI/CD, GitHub Actions, Terraform, AWS"
+      },
+      {
+        "label": "Testing & monitoring",
+        "text": "Jest, Vitest, Playwright, Sentry, Datadog"
+      },
+      {
+        "label": "Security & identity",
+        "text": "OpenID Connect, SSO, Better Auth, Auth0, GDPR"
+      }
+    ]
+  },
+  "articles": {
+    "title": "Technical articles",
+    "items": [
+      {
+        "title": "How I dump eslint/prettier for biome, and you should do the same!",
+        "meta": "Tooling, 3 min"
+      },
+      {
+        "title": "Deploy your first app on Kubernetes with OpenTofu",
+        "meta": "DevOps, 4 min"
+      },
+      {
+        "title": "100% local AI autocomplete in Zed is now possible with Zeta 2.1",
+        "meta": "AI, 3 min"
+      }
+    ]
+  },
+  "contact": {
+    "title": "A project to take on, a team to strengthen?",
+    "lead": "Let's talk about the context, the need and the team I would join. I work remotely, travel around Strasbourg and can spend 2 days a week in Paris or Lyon.",
+    "linkedin": "Message me on LinkedIn"
+  },
+  "footer": {
+    "release": "v{version}",
+    "build": "{channel} · built {date} UTC"
+  }
+}

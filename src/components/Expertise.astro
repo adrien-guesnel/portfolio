@@ -1,0 +1,24 @@
+---
+import type { Messages } from "../lib/i18n";
+
+interface Props {
+  t: Messages;
+}
+const { t } = Astro.props;
+---
+
+<section id="expertise" class="follows">
+  <div class="wrap">
+    <h2 data-reveal>{t.expertise.title}</h2>
+    <dl class="rows is-wide">
+      {
+        t.expertise.rows.map((row, i) => (
+          <div data-reveal style={`--i:${i % 4}`}>
+            <dt class="soft">{row.label}</dt>
+            <dd>{row.text}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </div>
+</section>

@@ -1,0 +1,17 @@
+---
+import Logo from "../components/Logo.astro";
+import Base from "../layouts/Base.astro";
+---
+
+<Base lang="fr" title="Page introuvable · Adrien Guesnel">
+  <meta slot="head" name="robots" content="noindex" />
+  <main class="not-found">
+    <Logo class="logo is-large" />
+    <h1>Page introuvable</h1>
+    <p class="soft" lang="en">Page not found</p>
+    <div class="actions">
+      <a class="button" href="/fr">Retour à l'accueil</a>
+      <a class="button ghost" href="/en" lang="en" hreflang="en">Back to the homepage</a>
+    </div>
+  </main>
+</Base>

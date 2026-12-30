@@ -1,38 +1,39 @@
-import { expect, test } from "./fixtures";
+import { expect, test } from "@playwright/test";
 
-test.describe("Language Switching", () => {
-  test("should switch between English and French", async ({ page }) => {
-    await page.goto("/en");
-    await page.waitForLoadState("networkidle");
-    await expect(page).toHaveURL(/\/en/);
+test("the root redirects to French", async ({ page }) => {
+  await page.goto("/");
+  await page.waitForURL(/\/fr$/);
+  await expect(page.locator("html")).toHaveAttribute("lang", "fr");
+});
 
-    const languages = page.getByRole("list", { name: "Language" });
-    const frButton = languages.getByRole("button", { name: "FR" });
-    await expect(frButton).toBeVisible();
-    await expect(languages.getByRole("button", { name: "EN" })).toHaveAttribute(
-      "aria-pressed",
-      "true",
-    );
-    await frButton.click();
+test("switches between English and French", async ({ page }) => {
+  await page.goto("/en");
+  await page.getByRole("link", { name: "FR (Version française)" }).click();
+  await page.waitForURL(/\/fr$/);
+  await expect(page.locator("html")).toHaveAttribute("lang", "fr");
 
-    await page.waitForURL(/\/fr/);
-    await expect(page).toHaveURL(/\/fr/);
+  await page.getByRole("link", { name: "EN (English version)" }).click();
+  await page.waitForURL(/\/en$/);
+  await expect(page.locator("html")).toHaveAttribute("lang", "en");
+});
 
-    const enButton = page.getByRole("list", { name: "Langue" }).getByRole("button", { name: "EN" });
-    await expect(enButton).toBeVisible();
-    await enButton.click();
-
-    await page.waitForURL(/\/en/);
-    await expect(page).toHaveURL(/\/en/);
+test("sends the language event before leaving, even when analytics never answers", async ({
+  page,
+}) => {
+  await page.addInitScript(() => {
+    Object.assign(window, {
+      plausible: (event: string, options: { props: { lang: string } }) =>
+        sessionStorage.setItem("event", `${event}:${options.props.lang}`),
+    });
   });
+  await page.goto("/en");
+  await page.getByRole("link", { name: "FR (Version française)" }).click();
+  await page.waitForURL(/\/fr$/);
+  expect(await page.evaluate(() => sessionStorage.getItem("event"))).toBe("Language Switched:fr");
+});
 
-  test("should preserve language after page reload", async ({ page }) => {
-    await page.goto("/fr");
-    await page.waitForLoadState("networkidle");
-    await expect(page).toHaveURL(/\/fr/);
-
-    await page.reload();
-    await page.waitForLoadState("networkidle");
-    await expect(page).toHaveURL(/\/fr/);
-  });
+test("unknown pages show the 404 page", async ({ page }) => {
+  const response = await page.goto("/nowhere");
+  expect(response?.status()).toBe(404);
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Page introuvable");
 });

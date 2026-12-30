@@ -1,0 +1,45 @@
+---
+import type { Messages } from "../lib/i18n";
+import { SOCIAL_LINKS } from "../lib/constants";
+import ExternalLink from "./ExternalLink.astro";
+import Logo from "./Logo.astro";
+
+interface Props {
+  t: Messages;
+}
+const { t } = Astro.props;
+
+const channel = process.env.APP_VERSION || "dev";
+const buildDate = process.env.BUILD_DATE || new Date().toISOString();
+const sha = (process.env.GIT_SHA ?? "").slice(0, 7);
+const version = /^\d+\.\d+\.\d+$/.test(channel)
+  ? t.footer.release.replace("{version}", channel)
+  : [
+      t.footer.build
+        .replace("{channel}", channel)
+        .replace("{date}", buildDate.slice(0, 16).replace("T", " ")),
+      sha,
+    ]
+      .filter(Boolean)
+      .join(" · ");
+---
+
+<footer class="footer">
+  <div class="wrap">
+    <Logo />
+    <p>© {buildDate.slice(0, 4)} Adrien Guesnel · {version}</p>
+    <nav aria-label={t.a11y.social}>
+      <ul>
+        {
+          SOCIAL_LINKS.map((link) => (
+            <li>
+              <ExternalLink href={link.href} newTab={t.a11y.newTab} event={link.event}>
+                {link.label}
+              </ExternalLink>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </div>
+</footer>

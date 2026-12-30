@@ -1,67 +1,38 @@
 ---
 name: plausible-tracking
-description: Track a new analytics event with Plausible on this portfolio. Use when adding, renaming, or debugging a Plausible event, wiring `usePlausibleEvents()` into a component, or looking up which events the site already fires.
+description: Track a new analytics event with Plausible on this portfolio. Use when adding, renaming, or debugging a Plausible event, or looking up which events the site already fires.
 ---
 
-# Plausible Tracking
+# Plausible tracking
 
 ## Setup
 
-- Script loaded in `src/app/[locale]/layout.tsx` via Next.js `<Script>` with `data-domain` set dynamically from the request `host` header (works in prod, staging, and dev)
-- Script source: `https://analytics.aguesnel.fr/js/script.hash.outbound-links.pageview-props.tagged-events.js`
-- Event types and props are centrally typed in `src/app/lib/plausible.ts`
+- `src/layouts/Base.astro` loads the script from `analytics.aguesnel.fr` with `data-domain` set to the current host, except on localhost.
+- `src/scripts/home.ts` sends the events (`initTracking`).
 
-## Adding a new event
+## Adding an event
 
-1. Add the event name and its props type to the `PlausibleEvents` map in `src/app/lib/plausible.ts`
-2. Call the hook in the component and fire the event
+On a link, no JavaScript is needed:
 
-```ts
-// src/app/lib/plausible.ts
-type PlausibleEvents = {
-  // events with no props
-  "My New Event": never;
-  // events with props
-  "My Event With Props": { key: string };
-};
+```astro
+<a href="/en" data-event="My Event" data-event-props={JSON.stringify({ key: "value" })}>…</a>
 ```
 
-```tsx
-import { usePlausibleEvents } from "@/src/app/lib/plausible";
+`ExternalLink.astro` takes the same thing as `event` and `eventProps`. `initTracking` only listens to
+links; anything else calls `window.plausible?.("My Event", { props: { key: "value" } })` from
+`home.ts`. Props values must be strings.
 
-export default function MyComponent() {
-  const plausible = usePlausibleEvents();
-
-  // Simple event
-  plausible("My New Event");
-
-  // With props
-  plausible("My Event With Props", { props: { key: "value" } });
-
-  // With callback (use when navigation happens immediately after — prevents XHR cancellation)
-  plausible("Language Switched", {
-    props: { lang: "en" },
-    callback: () => router.replace(pathname, { locale: "en" }),
-  });
-}
-```
+A link that stays in the same tab waits for the event before leaving, 300 ms at most, so an ad
+blocker never blocks the navigation.
 
 ## Existing events
 
 | Event | Props | Where |
 |---|---|---|
-| `Language Switched` | `{ lang: string }` | NavigationBar |
-| `Theme Toggled` | `{ theme: string }` | NavigationBar |
-| `Book Discovery Call Clicked` | `{ source: string }` | NavigationBar, Hero |
-| `Contact Form Submitted` | — | Contact form |
-| `Project Card Clicked` | `{ project: string; link: string }` | ProjectCard |
-| `Outbound: LinkedIn` | — | Footer |
-| `Outbound: Malt` | — | Footer |
-| `Outbound: GitHub` | — | Footer |
-
-## Notes
-
-- `usePlausibleEvents()` returns `usePlausible<PlausibleEvents>()` from `next-plausible` — TypeScript enforces valid event names and props at compile time
-- When Plausible isn't loaded (adblocker, dev), `window.plausible` is still queued by the inline init script so events are buffered harmlessly
-- Use `callback` when the event fires just before a page navigation to avoid the XHR being cancelled mid-flight
-- Props values must be strings
+| `Language Switched` | `lang` | Header |
+| `Theme Toggled` | `theme` | Header |
+| `Book Discovery Call Clicked` | `source`: `nav`, `hero`, `contact` | Meet button (name kept for the history) |
+| `Project Card Clicked` | `project`, `link` | Case studies |
+| `Outbound: LinkedIn` | | Contact, footer |
+| `Outbound: Malt` | | Footer |
+| `Outbound: GitHub` | | Footer |

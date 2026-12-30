@@ -1,0 +1,44 @@
+---
+import type { Messages } from "../lib/i18n";
+import Period from "./Period.astro";
+
+interface Props {
+  t: Messages;
+}
+const { t } = Astro.props;
+---
+
+<section id="experience" class="follows">
+  <div class="wrap">
+    <h2 data-reveal>{t.experience.title}</h2>
+    <div class="columns">
+      <ol class="rows" role="list">
+        {
+          t.experience.jobs.map((job, i) => (
+            <li data-reveal style={`--i:${i}`}>
+              <p class="soft">
+                <Period value={job.period} to={t.a11y.to} />
+              </p>
+              <div>
+                <h3>{job.title}</h3>
+                <p class="soft">{job.text}</p>
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+      <div class="profile" data-reveal>
+        {
+          t.experience.profile.map((block) => (
+            <div>
+              <h3>{block.title}</h3>
+              {block.lines.map((line) => (
+                <p>{line}</p>
+              ))}
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+</section>

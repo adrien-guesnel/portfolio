@@ -1,1 +1,18 @@
-pnpm exec commitlint --edit "$1"
+types="build|chore|ci|docs|feat|fix|perf|refactor|revert|style|test"
+# A verbose commit appends the diff below the scissors line.
+message=$(sed '/^# -* >8 -*$/,$d' "$1" | grep -v '^#' | sed '/^[[:space:]]*$/d')
+subject=$(printf '%s\n' "$message" | head -n 1)
+
+if printf '%s\n' "$subject" | grep -qE '^(Merge |Revert "|(fixup|squash|amend)! )'; then
+  exit 0
+fi
+
+if ! printf '%s\n' "$subject" | grep -qE "^($types)(\([^)]+\))?!?: .+"; then
+  echo "The subject must follow Conventional Commits: type(scope): subject"
+  exit 1
+fi
+
+if [ "$(printf '%s\n' "$message" | wc -l)" -gt 1 ]; then
+  echo "The commit message must be a single subject line, without body or footer"
+  exit 1
+fi

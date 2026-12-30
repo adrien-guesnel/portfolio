@@ -1,0 +1,30 @@
+---
+import type { Messages } from "../lib/i18n";
+import { ARTICLE_URLS } from "../lib/constants";
+import ExternalLink from "./ExternalLink.astro";
+
+interface Props {
+  t: Messages;
+}
+const { t } = Astro.props;
+---
+
+<section id="articles" class="follows">
+  <div class="wrap">
+    <h2 data-reveal>{t.articles.title}</h2>
+    <ul class="articles" role="list">
+      {
+        t.articles.items.map((article, i) => (
+          <li data-reveal style={`--i:${i}`}>
+            <h3>
+              <ExternalLink href={ARTICLE_URLS[i]} newTab={t.a11y.newTab}>
+                {article.title}
+              </ExternalLink>
+            </h3>
+            <p class="soft">{article.meta}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

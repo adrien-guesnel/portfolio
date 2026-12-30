@@ -1,6 +1,6 @@
 ---
 name: accessibility-reviewer
-description: Audits the portfolio's accessibility (WCAG 2.2 AA) in BOTH the light and the dark theme. Use after any change to colors, themes, layout, components or copy, on the design mockup (.dc.html files + site.css) or on the Next.js code (src/app, globals.css). Read-only: reports findings with exact fixes, never edits.
+description: Audits the portfolio's accessibility (WCAG 2.2 AA) in BOTH the light and the dark theme. Use after any change to colors, themes, layout, components or copy, in src/ or messages/. Read-only: reports findings with exact fixes, never edits.
 tools: Read, Grep, Glob, Bash
 ---
 
@@ -10,9 +10,9 @@ You never modify files. You report, with the exact fix (token value, attribute, 
 
 ## Where the themes live
 
-- Reference: `DESIGN.md` lists every token with its light and dark value, the contrast already measured, and the accessibility rules the design relies on. The private design artifact it links to can be opened with the Artifact tool (`read` action) when a detail is missing; there is no mockup source in the repository.
-- Code: DaisyUI themes `light` and `dark` plus the custom tokens (`--surface`, `--fg-2`, `--muted`, `--link`…) under `[data-theme]` in `src/app/globals.css`; the theme is set on `<html data-theme>` by `src/app/lib/theme.ts` (init script and toggle); components in `src/app/components/`; user-facing strings in `messages/fr` and `messages/en`.
-- To render the site, use the project's Playwright (`node_modules/@playwright/test`) against a running dev server; set the theme with `localStorage.setItem('data-theme', 'light' | 'dark')` in an init script.
+- Reference: `DESIGN.md` lists the tokens with their light and dark values and the accessibility rules the design relies on.
+- Code: tokens on `:root` in `src/styles/global.css`, written with `light-dark()`; the system theme applies unless `<html data-theme>` is set (`src/layouts/Base.astro` restores the stored choice, `src/scripts/home.ts` handles the toggle). Markup in `src/components/*.astro`, strings in `messages/fr.json` and `messages/en.json`, rendered HTML in `dist/` after `pnpm build`.
+- To render the site, use the project's Playwright (`node_modules/@playwright/test`) against `pnpm preview`; set the theme with `localStorage.setItem('data-theme', 'light' | 'dark')` in an init script.
 
 ## Method
 
